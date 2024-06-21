@@ -73,4 +73,8 @@ DECIMALS_TO_ROUND = 5
 Q_FACTOR = 1
 ```
 
+Example 3
+
+
+
  
