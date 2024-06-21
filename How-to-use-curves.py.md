@@ -46,6 +46,31 @@ Q_FACTOR = 1
 ```
 #### Example 2
 
+<img width="1234" alt="curves py example 2" src="https://github.com/MateoGitIt/constant-jerk-curve/assets/96802084/ac7bb92a-4d3d-4087-8b70-5e268ea75ead">
 
+*Variable configuration*:
+```
+VIEW = True
+VIEW_BOUNDS = [-300, 1000, -200, 200]
+ADD_DIVERGENCE_MOTION = True
+ADD_TEXTBOX = True
+ADD_BEST_FIT = True
+BEST_FIT_MODELS = {"3_poly": [1, 1, 1, 1], "5_poly": [1, 2, 3, 4, 5, 6], "10_poly": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]}
+```
+
+*Initial physical conditions*: 
+```
+TANGENTIAL_JERK = -0.5
+GRAVITATIONAL_ACCELERATION = 9.81
+INITIAL_ACCELERATION = 7
+INITIAL_SPEED = 10
+INITIAL_HEIGHT = 100
+CURVE_HORIZONTAL_LENGTH = 800
+TIME_DURATION = 18
+STEP_SIZE = 0.01
+TIME_INCREMENT = 0.01
+DECIMALS_TO_ROUND = 5
+Q_FACTOR = 1
+```
 
  
