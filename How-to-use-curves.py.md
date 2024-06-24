@@ -73,7 +73,7 @@ DECIMALS_TO_ROUND = 5
 Q_FACTOR = 1
 ```
 
-### Example 3
+#### Example 3
 
 <img width="1216" alt="curves py example 3" src="https://github.com/MateoGitIt/constant-jerk-curve/assets/96802084/1127ac28-312f-4c85-9aa8-af558f23b364">
 
@@ -103,7 +103,7 @@ DECIMALS_TO_ROUND = 3
 Q_FACTOR = 1
 ```
 
-### Example 4
+#### Example 4
 
 <img width="1269" alt="curves py example 4" src="https://github.com/MateoGitIt/constant-jerk-curve/assets/96802084/6eeec222-36d2-4b6c-b239-8ee6abf8416d">
 
@@ -131,7 +131,7 @@ DECIMALS_TO_ROUND = 3
 Q_FACTOR = 1
 ```
 
-### Example 5
+#### Example 5
 
 <img width="1294" alt="curves py example 5" src="https://github.com/MateoGitIt/constant-jerk-curve/assets/96802084/b53e3504-272d-4271-9cd6-74a83ac691f2">
 
