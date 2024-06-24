@@ -160,3 +160,4 @@ TIME_INCREMENT = 0.001
 DECIMALS_TO_ROUND = 3
 Q_FACTOR = 1
 ```
+Note that the R-squared coefficient for the best-fit parabola is rounded to three decimal places because `DECIMALS_TO_ROUND = 3`.
