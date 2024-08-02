@@ -121,3 +121,4 @@ PAUSE = 0.001
 VIEW_BOUNDS = [0, 300, -200, 200]
 DIVERGENCE_MOTION = True
 ```
+Note that the normal component of acceleration does not look perpendicular to the curve because `VIEW_BOUNDS = [0, 300, -200, 200]` does not create a square coordinate grid. **Only in square coordinate grids** will the vectors and their relative angles with the curve remain visually truthful. 
