@@ -11,7 +11,7 @@ The hodograph.py file has five variables you can modify to produce a hodograph o
 
 3. `PAUSE` (float): indicate the **time pause between each frame of the animation** in seconds. Small values make the animation smoother and may make it faster or slower depending on the number of `FRAMES`. 
 
-4. `VIEW_BOUNDS` (Python list): **You can provide the bounds of the view frame** by writing `VIEW_BOUNDS = [x1, x2, y1, y2]`. `x1` and `y1` are the lower x and y limits of the plot, while `x2` and `y2` are the upper limits.
+4. `VIEW_BOUNDS` (Python list): **You can provide the bounds of the view frame** by writing `VIEW_BOUNDS = [x1, x2, y1, y2]`. `x1` and `y1` are the lower x and y limits of the plot, while `x2` and `y2` are the upper limits. **Note:** If your view bounds don't create a square grid, the relative angles between the vectors, their components, and the curve may look wrong because `matplotlib` automatically readjusts the vector arrows to fit into a non-square coordinate system (i.e. **Example 6**).
 
 5. `ADD_DIVERGENCE_MOTION` (True/False bool): If set to `True`, the **parabolic free fall motion after the object's trajectory diverges from the curve will be displayed in the plot**. The point at which the object stops being in contact with the curve will be marked by a dark X. The object's position, speed, and acceleration at the divergence point will be printed to the terminal. If set to `False`, the free fall trajectory will not be displayed.
 
@@ -103,5 +103,21 @@ VECTORS = [("jerk", 20, "tang_norm"), ("accel", 15, "tang_norm")]
 FRAMES = 1000
 PAUSE = 0.001
 VIEW_BOUNDS = [0, 400, -200, 200]
+DIVERGENCE_MOTION = True
+```
+#### Example 6
+
+<img width="599" alt="Screenshot 2024-08-01 at 10 48 41 PM" src="https://github.com/user-attachments/assets/3080bdc4-bea3-49ff-8c0b-37524c77497e">
+
+*Terminal*:
+
+<img width="231" alt="Screenshot 2024-08-01 at 10 48 56 PM" src="https://github.com/user-attachments/assets/6ed9567d-d551-48de-9fc3-374558727358">
+
+*Variable configuration*:
+```
+VECTORS = [("accel", 10, "tang_norm")]
+FRAMES = 1000
+PAUSE = 0.001
+VIEW_BOUNDS = [0, 300, -200, 200]
 DIVERGENCE_MOTION = True
 ```
