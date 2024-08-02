@@ -87,4 +87,21 @@ PAUSE = 0.001
 VIEW_BOUNDS = [0, 120, -50, 50]
 DIVERGENCE_MOTION = False
 ```
-By adding `"tan_norm"` to the jerk tuple, the components of jerk that are tangential and normal to the curve are displayed. Note that you don´t need to use two tuples every time you run the script; this example only shows jerk because only one tuple for this element was passed into `VECTORS`.
+By adding `"tan_norm"` to the jerk tuple, the components of jerk that are tangential and normal to the curve are displayed. Note that you don´t need to use two tuples every time you run `hodograph.py`; this example only shows jerk because only one tuple for this element was passed into `VECTORS`.
+
+#### Example 5
+
+<img width="603" alt="Screenshot 2024-08-01 at 10 40 16 PM" src="https://github.com/user-attachments/assets/06c02fad-78dc-4ed8-a9ed-fa43b25a33b2">
+
+*Terminal*:
+
+<img width="238" alt="Screenshot 2024-08-01 at 10 42 17 PM" src="https://github.com/user-attachments/assets/794ce497-528e-4529-92ac-d80419089507">
+
+*Variable configuration*:
+```
+VECTORS = [("jerk", 20, "tang_norm"), ("accel", 15, "tang_norm")]
+FRAMES = 1000
+PAUSE = 0.001
+VIEW_BOUNDS = [0, 400, -200, 200]
+DIVERGENCE_MOTION = True
+```
