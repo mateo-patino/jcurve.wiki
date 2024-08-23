@@ -5,13 +5,13 @@ The `curves.py` file has **six variables** you can modify to control different c
   
 2. `VIEW_BOUNDS` (Python list): If `VIEW` is set to `True`, you can **provide the bounds of the view frame** by writing `VIEW_BOUNDS = [x1, x2, y1, y2]`. `x1` and `y1` are the lower x and y limits of the plot, while `x2` and `y2` are the upper limits.
   
-3. `ADD_DIVERGENCE_MOTION` (True/False bool): If set to `True`, the **parabolic free fall motion** after the object's trajectory diverges from the curve **will be displayed in the plot**. The point at which the object stops being in contact with the curve will be marked by a dark **X**. The object's position, speed, and acceleration at the divergence point will be printed to the terminal. If set to `False`, the free fall trajectory will not be displayed.
+3. `ADD_DIVERGENCE_MOTION` (True/False bool): If set to `True`, the **parabolic free fall motion** after the object's trajectory diverges from the curve **will be displayed in the plot**. The point at which the object stops being in contact with the curve will be marked by a dark **X**, if it exists. The object's position, speed, and acceleration at the divergence point will be printed to the terminal. If set to `False`, the free fall trajectory will not be displayed.
 
 4. `ADD_TEXTBOX` (True/False bool): indicate whether to **add a text box to the bottom-right corner of the plot** displaying the initial physical conditions. If set to `False`, no text box will be displayed.
 
-5. `ADD_BEST_FIT` (True/False bool): Indicate whether to **calculate and display best-fit polynomial models** alongside the constant-jerk curve. If set to `False`, no best-fit curves will be displayed.
-6. `BEST_FIT_MODELS` (Python dictionary): if `ADD_BEST_FIT` is set to `True`, `BEST_FIT_MODELS` allows you to indicate **what polynomial models** you'd like to plot along with **their corresponding initial guesses** (a rough initial guess for the coefficients of the polynomial's terms must be provided). The syntax to modify to pass in this information is `BEST_FIT_MODELS = {"N_poly": [a, b, c, ...]}`.
-    * `N` is the degree of the desired polynomial, and `[a, b, c, ...]` is a **list containing the coefficients for the initial guess** of             that `N`-degree polynomial. Note that for an `N`-degree polynomial, the **list must contain** `N` coefficients and one y-intercept             constant for a total of `N+1` values in the list.
+5. `ADD_BEST_FIT` (True/False bool): Indicate whether to **calculate and display best-fit polynomial curves** alongside the constant-jerk curve. If set to `False`, no best-fit curves will be displayed.
+6. `BEST_FIT_MODELS` (Python dictionary): if `ADD_BEST_FIT` is set to `True`, `BEST_FIT_MODELS` allows you to indicate **what polynomial models** you'd like to plot along with **their corresponding initial guesses** (a rough initial guess for the coefficients of the polynomial's terms must be provided). The syntax to pass in this information is `BEST_FIT_MODELS = {"N_poly": [a, b, c, ...]}`.
+    * `N` is the degree of the desired polynomial, and `[a, b, c, ...]` is a **list containing the coefficients for the initial guess** of             that `N`-degree polynomial. Note that for an `N`-degree polynomial, the **list of initial guesses must contain** `N+1` values.
     * You can plot one or more polynomial models at a time by **separating each polynomial-coefficient pair in the dictionary with a comma**.         For example, to plot three `N`, `M`, and `K`-degree polynomials, you can change
    `BEST_FIT_MODELS` to
 ```
